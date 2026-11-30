@@ -10,6 +10,8 @@
   <a href="https://myportfolio-eta-drab-55.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-FF6B6B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/d-lidiya-68388a331/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4D96FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:duddekuntalidiya@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-FFD93D?style=for-the-badge&logo=gmail&logoColor=18181B" alt="Gmail"/></a>
+  <a href="https://x.com/Duddekunta96291"><img src="https://img.shields.io/badge/X-@Duddekunta96291-18181B?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://discord.com/"><img src="https://img.shields.io/badge/Discord-lidiya0700-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
   <a href="https://leetcode.com/u/lidiyareddyd/"><img src="https://img.shields.io/badge/LeetCode-593%2B-6BCB77?style=for-the-badge&logo=leetcode&logoColor=18181B" alt="LeetCode"/></a>
   <img src="https://komarev.com/ghpvc/?username=alwaysalearner1234&style=for-the-badge&color=C084FC&label=VIEWS" alt="Profile Views"/>
 </p>
